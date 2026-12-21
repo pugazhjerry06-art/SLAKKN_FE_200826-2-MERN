@@ -172,99 +172,126 @@
 
 // Task - 04
 
+// import { useState } from "react";
+
+// const App = () => {
+
+//   const [user, setUser] = useState({
+//   name: "Bala",
+//   age: 22,
+//   city: "Chennai"
+// });
+
+
+// const add = ()=>{
+
+//   const copy = {...user,Email:"pugazh@gmail.com"}
+
+//   // setUser(copy)
+
+//   // method 2 
+
+//   setUser((p)=>({...p,Email:"pugazh@gmail.com"}))
+  
+// }
+
+// const updatename=()=>{
+//   const copy = {...user,name:"Mugund"}
+//   setUser(copy)
+
+//   // method 2 
+
+//   // setUser((P)=>({...P,name:"Mugund"}))
+// }
+
+// const updateage = ()=>{
+//   const copy = {...user,age:23}
+//   // setUser(copy)
+
+//   // method 2
+
+//   setUser((p)=>({...p,age:23}))
+// }
+
+// const deletecity = ()=>{
+// const {city ,...rest} = user ;
+
+// // setUser(rest)
+
+// // method 2 
+
+// setUser((p)=>{const {city,...hello} = p 
+// return hello })
+
+// }
+
+// const  updateobject =()=>{
+
+//   const copy = {...user,name:"Mugund",age:23,city:"Chennai"}
+//   setUser(copy)
+
+//   // setUser((P)=>({...P,name:"Mugund",age:23,city:"Chennai"}))
+// }
+
+
+
+//   return (
+//     <>
+
+
+
+
+
+
+//     <div>
+
+//       <h1>User Data</h1>
+
+//       <p>Name:{user.name}</p>
+//       <p>Age:{user.age}</p>
+//       {user.city && <p>City:{user.city}</p>}
+//       {user.Email && <p>Email:{user.Email}</p>}
+
+     
+
+
+
+//       <button onClick={add}>Add</button>
+
+//       <button onClick={updatename}>update Name</button>
+//       <button onClick={updateage}>update Age</button>
+//       <button onClick={deletecity}>Delete City</button>
+//       <button onClick={updateobject}> updated object</button>
+
+
+
+//     </div>
+    
+//     </>
+//   )
+// }
+
+// export default App
+
+
+// Task - 05
+
 import { useState } from "react";
 
 const App = () => {
 
-  const [user, setUser] = useState({
-  name: "Bala",
-  age: 22,
-  city: "Chennai"
+  const [product, setProduct] = useState({
+  name: "Laptop",
+  price: 45000,
+  stock: 10
 });
-
-
-const add = ()=>{
-
-  const copy = {...user,Email:"pugazh@gmail.com"}
-
-  // setUser(copy)
-
-  // method 2 
-
-  setUser((p)=>({...p,Email:"pugazh@gmail.com"}))
-  
-}
-
-const updatename=()=>{
-  const copy = {...user,name:"Mugund"}
-  setUser(copy)
-
-  // method 2 
-
-  // setUser((P)=>({...P,name:"Mugund"}))
-}
-
-const updateage = ()=>{
-  const copy = {...user,age:23}
-  // setUser(copy)
-
-  // method 2
-
-  setUser((p)=>({...p,age:23}))
-}
-
-const deletecity = ()=>{
-const {city ,...rest} = user ;
-
-// setUser(rest)
-
-// method 2 
-
-setUser((p)=>{const {city,...hello} = p 
-return hello })
-
-}
-
-const  updatedobject =()=>{
-  setUser()
-}
-
-
-
-
-
 
   return (
     <>
 
-
-
-
-
-
-    <div>
-
-      <h1>User Data</h1>
-
-      <p>Name:{user.name}</p>
-      <p>Age:{user.age}</p>
-      {user.city && <p>City:{user.city}</p>}
-      {user.Email && <p>Email:{user.Email}</p>}
-
-
-
-      <button onClick={add}>Add</button>
-
-      <button onClick={updatename}>update Name</button>
-      <button onClick={updateage}>update Age</button>
-      <button onClick={deletecity}>Delete City</button>
-      <button onClick={updateobject}> updated object</button>
-
-
-
-    </div>
     
     </>
+   
   )
 }
 
