@@ -276,27 +276,118 @@
 
 // Task - 05
 
-import { useState } from "react";
+// import { useState } from "react";
 
-const App = () => {
+// const App = () => {
 
-  const [product, setProduct] = useState({
-  name: "Laptop",
-  price: 45000,
-  stock: 10
-});
+//   const [product, setProduct] = useState({
+//   name: "Laptop",
+//   price: 45000,
+//   stock: 10
+// });
 
-  return (
+//   return (
 
-    <>
-
-    
-
-
+//     <>
 
     
-    </>
+
+
+
+    
+//     </>
    
+//   )
+// }
+
+// export default App
+
+// Requirements
+// Add a new number.
+
+// Increase all numbers by 10.
+
+// Update a selected number.
+
+// Delete all even numbers.
+
+// Display the sum of all numbers.
+
+// Reset the array.
+
+// Concepts: map(), filter(), reduce(), conditional operations.
+
+
+
+import{useState} from "react"
+const App = () => {
+  const [numbers, setNumbers] = useState([
+  10, 20, 30, 40, 50]);
+
+
+  const add= ()=>{
+    const one =[...numbers,60,70,80,90,100]
+    // setNumbers(one)
+      setNumbers((p)=>[...p,60,70])
+
+  }
+
+
+  const update=()=>{
+    const two =[...numbers]
+    const third=two.map((e,i)=>i==3?"78979":e)
+    // setNumbers(third)
+
+setNumbers((p)=>two.map((e,i)=>i==4?"876778":e))
+
+}
+  
+const deletes=()=>{
+  const four=[...numbers]
+  const five=four.filter((e,i)=>i!==2)
+  // setNumbers(five)
+  setNumbers((p)=>p.map((e)=>e%2===0))
+
+}
+const increse=()=>{
+  const apple=[...numbers]
+  const banana=apple.map((e,i)=>e+100)
+  setNumbers(banana)
+}
+
+const [total, setTotal] = useState(0);
+
+const totalt = () => {
+  const result = numbers.reduce((a, c) => a + c, 0);
+  setTotal(result);
+};
+ 
+
+ 
+
+return (
+  <>
+
+
+
+
+
+
+
+  <div>
+    {numbers.map((e,i)=>(
+      <h1 key={i}>{e}</h1>
+    
+    ))}
+
+  </div>
+  <button onClick={add}>ADD</button>
+  <button onClick={update}>UpDated</button>
+  <button onClick={deletes}>Delete</button>
+  <button onClick={increse}>INCRESE</button>
+  <button onClick={totalt}>Total</button>
+
+  </>
   )
 }
 
