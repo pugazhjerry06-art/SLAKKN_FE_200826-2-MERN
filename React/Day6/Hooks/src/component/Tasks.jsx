@@ -5,8 +5,8 @@ const Tasks = () => {
     const [show, setShow] = useState(false);
 
     const handleclick = ()=>{
-        setShow(!show)
-    }
+        setShow(! show)
+    }                                                                                                                                   
   return (
     <>
     <input type={show?"text":"password"}/>
